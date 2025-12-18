@@ -1,0 +1,5 @@
+{
+  "name": "HabitQuest - Gamified Tracker",
+  "description": "A gamified habit tracking application where users earn XP and level up by completing daily tasks, based on the BMB 401 Design Document.",
+  "requestFramePermissions": []
+}
